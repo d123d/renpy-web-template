@@ -1,0 +1,17 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Ren'Py build/cache (if source project is added later)
+**/cache/
+**/saves/
+*.rpyc
+*.rpymc
+tmp/
+log.txt
+errors.txt
+traceback.txt
